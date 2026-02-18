@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Java Engineer (BRMS / Drools)",
+    "slug": "java-engineer-brms-drools",
+    "category": "IT",
+    "type": "Contract",
+    "location": "Remote / USA",
+    "summary": "Build Java apps integrating BRMS (Drools/Red Hat Decision Manager) to automate decisioning and policy logic.",
+    "description": [
+      "Develop Java services with rule engine integration",
+      "Translate requirements into rules/decision tables",
+      "Optimize and troubleshoot rules execution"
+    ],
+    "requirements": [
+      "5+ years Java (Spring)",
+      "Experience with Drools / IBM ODM / Red Hat Decision Manager",
+      "REST APIs, CI/CD, testing"
+    ],
+    "applyEmail": "careers@ambiboot.com"
+  },
+  {
+    "title": "Project Coordinator (Non-IT)",
+    "slug": "project-coordinator-non-it",
+    "category": "Non-IT",
+    "type": "Full-time",
+    "location": "Sunrise, FL",
+    "summary": "Support operations by coordinating schedules, documentation, and stakeholder communication.",
+    "description": ["Coordinate project timelines", "Prepare reports and documentation", "Support cross-functional teams"],
+    "requirements": ["Strong communication", "Organized and detail-oriented", "Basic Excel/Docs"],
+    "applyEmail": "careers@ambiboot.com"
+  }
+]
